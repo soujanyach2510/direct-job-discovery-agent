@@ -1,0 +1,9 @@
+streamlit
+playwright
+beautifulsoup4
+requests
+pydantic
+lxml
+tenacity
+tldextract
+ddgs
